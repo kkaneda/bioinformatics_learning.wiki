@@ -1,10 +1,10 @@
-# Bioinformatics Learning 
+# Goal
 
 - Learn Bioinformatics basics and understand the computational/storage
 requirement of the problems in the area. 
 - Focus on *high performance computing, big data, and machine learning*.
 
-## Background
+# Background
 
 Bioinformatics is one of the areas that have been rapidly advancing.
 For example, the cost of sequencing a whole human genome is getting
@@ -34,13 +34,13 @@ don't discuss here.) Companies like
 building platforms for genomics data analysis and sharing on top of
 cloud.
     
-## Learning Material
+# Learning Material
 
 This section summarizes material (e.g., course, papers, software) that
 would be useful for learning Bioinformatics. (*Disclaimer*: I didn't go
 thorough all of them mentioned here.)
 
-### Overview
+## Overview
 
 Coursera courses:
 
@@ -57,7 +57,7 @@ Text book, etc.:
 - [Rosalin: A platform for learning bioinformatics and programming through problem solving](http://rosalind.info/problems/locations/). Most (?) of the programming problems in this site also comes from Bioinformatics Specialization.
 - [String Algorithms and Algrorithms in Computational Biology - Gusfield](http://web.cs.ucdavis.edu/~gusfield/cs224f11/)
 
-### Sequence Alignment
+## Sequence Alignment
 
 DNA/RNA sequence and alignment is one of the popular problems in
 Bioinformatics. Burrows–Wheeler transform is one of the classic
@@ -120,7 +120,7 @@ Software:
 - [Bioconductor](https://www.bioconductor.org/): Tools for the analysis and comprehension of high-throughput genomic data.
 - [MEME Suite](http://meme-suite.org/): Motif-based sequence analysis tool
 
-### Data Compression
+## Data Compression
 
 Papers:
 - [SAM/BAM format specification](http://samtools.github.io/hts-specs/SAMv1.pdf)
@@ -132,21 +132,21 @@ Software:
   and toolkit for highly efficient and tunable reference-based
   compression of sequence data.
 
-### Genome Databases 
+## Genome Databases 
 
 - [NCBI BLAST Database](https://blast.ncbi.nlm.nih.gov/smartblast/?LINK_LOC=BlastHomeLink)
 - [Pfam](http://pfam.xfam.org/): A database of HMMs and multiple alignments representing protein families.
 - UniProt: A comprehensive resource for protein sequence and annotation data.
 - WormBase: An authoritative nonredundant database of nematode predicted protein sequences.
 
-### Workflow Management
+## Workflow Management
 
 - [Illumina BaseSpace](https://basespace.illumina.com/apps/): A
   cloud-based genomics computing environment for next-generation
   sequencing (NGS) data management and analysis.
 - [Galaxy](https://usegalaxy.org/): A web-based platform for data intensive biomedical research.
 
-### GitHub
+## GitHub
 
 - https://github.com/lh3/bwa (Burrows-Wheeler Aligner)
 - https://github.com/samtools (samtools, htslib, bcftools)
@@ -156,7 +156,7 @@ Software:
 - https://github.com/BD2KGenomics
 - https://github.com/kundajelab/dragonn
 
-### Companies, Research Institutes, and Projects
+## Companies, Research Institutes, and Projects
    
 - [BROAD Institute](https://www.broadinstitute.org/)
 - [Illumina](https://www.illumina.com/)
@@ -169,7 +169,7 @@ Software:
 - [CANDLE - Exascale CANcer Distributed Learning Environment](https://cbiit.nci.nih.gov/ncip/hpc/candle)
 - [Computational Genomics Research Group](http://compbio.berkeley.edu/)
 
-## Potential Areas for Improvement
+# Potential Areas for Improvement
 
 - *Modern engineering to existing research tools*: One problem we've been
   seeing is that some of the existing tools are written by researchers,
@@ -205,17 +205,16 @@ The following areas are interesting, but there might not be right problems to be
   (not by inventing a new storage system).
 - Common API and tool integration
 
-### Project Ideas
+## Project Ideas
 
 - Code quality improvement to [BWA](https://github.com/openpcb/bwa).
   BWA is written in C with no unit test code. Related work:
   [this code](https://github.com/ytchen0323/cloud-scale-bwamem) and
   [this discussion](https://github.com/bigdatagenomics/adam/issues/1311).
 
+# Miscellaneous Notes
 
-## Miscellaneous Notes
-
-### DNA, RNA, and Protein
+## DNA, RNA, and Protein
 
 - The Central Dogma of Molecular Biology: "DNA makes RNA makes protein.”
 - DNA: Sequence of {A, C, G, T}
@@ -229,7 +228,7 @@ The following areas are interesting, but there might not be right problems to be
 - Chromesome: A set of genes(?)
 - Gene: A set of DNA sequences(?)
 
-#### Paired Read 
+### Paired Read 
 
 A paired-end (PE) sequence is a common practice in next-generation
 sequencing. Given a test genome, lab processes are used to break the
@@ -258,7 +257,7 @@ Numbers:
   paper).
 - About 20,000 genes in the human genome 
 
-#### Transcription
+### Transcription
 
 - The DNA sequence is first transcribed into precursor mRNA (pre-mRNA).
 - The pre-mRNA is further processed to make a messenger RNA (mRNA).
@@ -279,7 +278,7 @@ Polyadenylation:
 - A pervasive mechanism responsible for regulating mRNA function, stability, localization, and translation efficiency. 
 - Append a sequence of adenine bases to the end of the mRNA.
 
-### DNA Sequence / Alignment
+## DNA Sequence / Alignment
 
 For each read, we find the position in the genome that the read is
 most likely to have come from. As an exact search is too expensive,
@@ -309,7 +308,7 @@ accompanied by an estimate of variant frequency and some measure of
 confidence
 ([reference](https://www.bioconductor.org/help/course-materials/2014/CSAMA2014/3_Wednesday/lectures/VariantCallingLecture.pdf))
 
-### RNA Sequence (RNA-seq) / Alignment
+## RNA Sequence (RNA-seq) / Alignment
 
 Two key tasks make these analyses computationally intensive. The
 first task is an accurate alignment of reads that contain mismatches,
@@ -324,8 +323,7 @@ molecules. These alignment challenges are further compounded by the
 presence of multiple copies of identical or related genomic sequences
 that are themselves transcribed, making precise mapping difficult (cited from the STAR paper).
 
-
-### Finding Protein-binding DNA/RNA
+## Finding Protein-binding DNA/RNA
 
 - ChIP-seq: common experimental protocol for DNA-binding proteins
 - RIP- and CLIP-seq: RNA-binding proteins
@@ -333,7 +331,7 @@ that are themselves transcribed, making precise mapping difficult (cited from th
 - MEME
 - Position Frequency Matrix (PFM) and beyond
 
-### Machine Learning Approach to Model the Genetic Basis of Disease Risks
+## Machine Learning Approach to Model the Genetic Basis of Disease Risks
 
 Genome-Wide association studies:
 - Predict disease risks
