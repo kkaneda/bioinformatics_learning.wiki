@@ -103,10 +103,10 @@ Software:
 Machine learning is one of the areas that we see very rapid progress,
 and people are trying to apply the technology to solve Bioinformatics
 problems (e.g., why not try LSTM instead of HMM as people do for
-speech recognition).
+speech recognition). For example, one of the goals would be to predict phenotypes, such as disease risks, from a genotype. 
 
 Papers:
-- [M. Leung, et al. Machine learning in genomic medicine: a review of computational problems and data sets. Proceedings of the IEEE, 2016](http://ieeexplore.ieee.org/document/7347331/)
+- [M. Leung, et al. Machine learning in genomic medicine: a review of computational problems and data sets. Proceedings of the IEEE, 2016](http://ieeexplore.ieee.org/document/7347331/). This paper summarizes how machine learning can solve problems in genomic medicine and proposes a cell variables approach where models are trained to predict how genotype influences “cell variables” such as concentrations of proteins.
 - [R. Irizarry, et al.Biomedical data science. course notes, EdX PH525.1x 2015](http://genomicsclass.github.io/book/)
 - [B. Yoon. Hidden Markov Models and their applications in biological sequence analysis. Curr Genomics, 2009](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766791/)
 - [P. Larrañaga, et al. Machine learning in bioinformatics. Brief Bioinform, 2006](https://academic.oup.com/bib/article/doi/10.1093/bib/bbk007/264025/Machine-learning-in-bioinformatics)
