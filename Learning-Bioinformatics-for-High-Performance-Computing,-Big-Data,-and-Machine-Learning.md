@@ -46,7 +46,7 @@ Coursera courses:
 
 - [Bioinformatics Specialization](https://www.coursera.org/specializations/bioinformatics).
   This specialization consists of seven courses and covers various
-  topics such as genome assembly with De Bruijn graphs,
+  topics such as motif search, genome assembly with De Bruijn graphs,
   Burrows-Wheeler read mapping, profile hidden Hidden Markov Models
   for sequence alignment. The final course uses the BaseSpace cloud
   platform developed by Illumina.
@@ -54,7 +54,7 @@ Coursera courses:
 
 Text book, etc.:
 - [Phillip Compeau, Pavel Pevzner. Bioinformatics Algorithms - An Active Learning Approach](http://bioinformaticsalgorithms.com/). This is a textbook used by Bioinformatics Specialization.
-- [Rosalin: A platform for learning bioinformatics and programming through problem solving](http://rosalind.info/problems/locations/). Most (?) of the programming problems in this site also comes from Bioinformatics Specialization.
+- [Rosalin: A platform for learning bioinformatics and programming through problem solving](http://rosalind.info/problems/locations/). Most (?) of the programming problems in this site also come from Bioinformatics Specialization.
 - [String Algorithms and Algrorithms in Computational Biology - Gusfield](http://web.cs.ucdavis.edu/~gusfield/cs224f11/)
 
 ## Sequence Alignment
@@ -62,8 +62,11 @@ Text book, etc.:
 DNA/RNA sequence and alignment is one of the popular problems in
 Bioinformatics. Burrows–Wheeler transform is one of the classic
 algorithms in the area, and various efforts have been made to run a
-sequence algorithm in parallel/distributed environments. Please see
-a later section for the details of the sequence alignment problem.
+sequence algorithm in parallel/distributed environments. In particular, the SIGMOD papers 
+listed here are very good for me to understand the problem and
+how recent technologies on parallel/distributed computing is used. 
+
+Please see a later section to know the details of the sequence alignment problem.
 
 Papers:
 
