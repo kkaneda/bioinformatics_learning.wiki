@@ -109,7 +109,7 @@ problems (e.g., why not try LSTM instead of HMM as people do for
 speech recognition). For example, one of the goals would be to predict phenotypes, such as disease risks, from a genotype. 
 
 Papers:
-- [T. Ching, et al. Opportunities and obstacles for deep learning in biology and medicine](https://greenelab.github.io/deep-review/)
+- [T. Ching, et al. Opportunities and obstacles for deep learning in biology and medicine 2017](https://greenelab.github.io/deep-review/) This paper summarizes the current status of deep learning research and its challenges. The following three research areas are discussed with various example research work: (1) disease and patient categorization, (2) fundamental biological study, (3) treatment of patients. 
 - [M. Leung, et al. Machine learning in genomic medicine: a review of computational problems and data sets. Proceedings of the IEEE, 2016](http://ieeexplore.ieee.org/document/7347331/). This paper summarizes how machine learning can solve problems in genomic medicine and proposes a cell variables approach where models are trained to predict how genotype influences “cell variables” such as concentrations of proteins.
 - [R. Irizarry, et al.Biomedical data science. course notes, EdX PH525.1x 2015](http://genomicsclass.github.io/book/)
 - [B. Yoon. Hidden Markov Models and their applications in biological sequence analysis. Curr Genomics, 2009](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766791/)
@@ -120,9 +120,9 @@ Programming contests:
 - [NF2 Tumor Genomics Hackathon](https://sv.ai/hackathon/)
 
 Software:
-- [DragoNN](http://kundajelab.github.io/dragonn/): A toolkit to teach and learn about deep learning for genomics.
-- [Bioconductor](https://www.bioconductor.org/): Tools for the analysis and comprehension of high-throughput genomic data.
 - [MEME Suite](http://meme-suite.org/): Motif-based sequence analysis tool
+- [Bioconductor](https://www.bioconductor.org/): Tools for the analysis and comprehension of high-throughput genomic data.
+- [DragoNN](http://kundajelab.github.io/dragonn/): A toolkit to teach and learn about deep learning for genomics.
 
 ## Data Compression
 
