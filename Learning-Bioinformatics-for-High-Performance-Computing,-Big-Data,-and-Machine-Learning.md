@@ -53,7 +53,7 @@ Coursera courses:
 - [Genomic Data Science Specialization](https://www.coursera.org/specializations/genomic-data-science#courses)
 
 Text book, etc.:
-- [Phillip Compeau, Pavel Pevzner. Bioinformatics Algorithms - An Active Learning Approach](http://bioinformaticsalgorithms.com/). This is a textbook used by Bioinformatics Specialization.
+- [Phillip Compeau, Pavel Pevzner. "Bioinformatics Algorithms - An Active Learning Approach"](http://bioinformaticsalgorithms.com/). This is a textbook used by Bioinformatics Specialization.
 - [Rosalin: A platform for learning bioinformatics and programming through problem solving](http://rosalind.info/problems/locations/). Most (?) of the programming problems in this site also come from Bioinformatics Specialization.
 - [String Algorithms and Algrorithms in Computational Biology - Gusfield](http://web.cs.ucdavis.edu/~gusfield/cs224f11/)
 
@@ -109,11 +109,11 @@ problems (e.g., why not try LSTM instead of HMM as people do for
 speech recognition). For example, one of the goals would be to predict phenotypes, such as disease risks, from a genotype. 
 
 Papers:
-- [T. Ching, et al. Opportunities and obstacles for deep learning in biology and medicine 2017](https://greenelab.github.io/deep-review/) This paper summarizes the current status of deep learning research and its challenges. The following three research areas are discussed with various example research work: (1) disease and patient categorization, (2) fundamental biological study, (3) treatment of patients. 
-- [M. Leung, et al. Machine learning in genomic medicine: a review of computational problems and data sets. Proceedings of the IEEE, 2016](http://ieeexplore.ieee.org/document/7347331/). This paper summarizes how machine learning can solve problems in genomic medicine and proposes a cell variables approach where models are trained to predict how genotype influences “cell variables” such as concentrations of proteins.
-- [R. Irizarry, et al.Biomedical data science. course notes, EdX PH525.1x 2015](http://genomicsclass.github.io/book/)
-- [B. Yoon. Hidden Markov Models and their applications in biological sequence analysis. Curr Genomics, 2009](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766791/)
-- [P. Larrañaga, et al. Machine learning in bioinformatics. Brief Bioinform, 2006](https://academic.oup.com/bib/article/doi/10.1093/bib/bbk007/264025/Machine-learning-in-bioinformatics)
+- [T. Ching, et al. "Opportunities and obstacles for deep learning in biology and medicine". 2017](https://greenelab.github.io/deep-review/) This paper summarizes the current status of deep learning research and its challenges. The following three research areas are discussed with various example research work: (1) disease and patient categorization, (2) fundamental biological study, (3) treatment of patients. 
+- [M. Leung, et al. "Machine learning in genomic medicine: a review of computational problems and data sets". Proceedings of the IEEE, 2016](http://ieeexplore.ieee.org/document/7347331/). This paper summarizes how machine learning can solve problems in genomic medicine and proposes a cell variables approach where models are trained to predict how genotype influences “cell variables” such as concentrations of proteins.
+- [R. Irizarry, et al. "Biomedical data science". Course notes, EdX PH525.1x 2015](http://genomicsclass.github.io/book/)
+- [B. Yoon. "Hidden Markov Models and their applications in biological sequence analysis". Curr Genomics, 2009](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766791/)
+- [P. Larrañaga, et al. "Machine learning in bioinformatics". Brief Bioinform, 2006](https://academic.oup.com/bib/article/doi/10.1093/bib/bbk007/264025/Machine-learning-in-bioinformatics)
 
 Programming contests:
 - Merck Molecular Activity Challenge
