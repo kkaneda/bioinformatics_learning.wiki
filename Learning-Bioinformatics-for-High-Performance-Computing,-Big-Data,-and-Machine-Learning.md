@@ -173,6 +173,7 @@ Papers:
 - [Grail](https://grail.com/)
 - [Seven Bridges Genomics](https://www.sevenbridges.com/)
 - [DNAstack](https://www.dnastack.com/#/)
+- [DNAnexus](https://www.dnanexus.com/)
 - [Color Genomics](https://www.color.com/)
 - [Genomic Data Commons](https://gdc.cancer.gov/)
 - [CANDLE - Exascale CANcer Distributed Learning Environment](https://cbiit.nci.nih.gov/ncip/hpc/candle)
