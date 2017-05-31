@@ -175,6 +175,8 @@ Software:
 
 # Potential Areas for Improvement
 
+This section discusses potential areas where we might be able to contribute to Bioinformatics and its practical applications. 
+
 - *Modern engineering to existing research tools*: One problem we've been
   seeing is that some of the existing tools are written by researchers,
   not professional fulltime software engineers. The quality of overall code
@@ -188,7 +190,7 @@ Software:
   How can we tell how it affects the final output of a workflow
   consisting of many pipelines?
 - *Cloud*: TBD. How can we run existing tools efficiently in Cloud environment? Is there
-  any problems specific to Bioinformatic? For example, can we simply upload large genome
+  any problem specific to Bioinformatic? For example, can we simply upload large genome
   data to Cloud? Is it too slow? Is there any preprocessing needed?
 - *Machine learning*: TBD.
 - A way to present problems to computer scientists and engineers without
@@ -211,6 +213,9 @@ The following areas are interesting, but there might not be right problems to be
 
 ## Project Ideas
 
+- Cloud cost analysis: There are various solutions we can choose to
+  satisfy our requirements, and we need to evaluate the solutions
+  based on certain criteria. Cost in one of the important ones to consider.
 - Code quality improvement to [BWA](https://github.com/openpcb/bwa).
   BWA is written in C with no unit test code. Related work:
   [this code](https://github.com/ytchen0323/cloud-scale-bwamem) and
