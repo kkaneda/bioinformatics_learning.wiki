@@ -136,6 +136,11 @@ Software:
   and toolkit for highly efficient and tunable reference-based
   compression of sequence data.
 
+## Cloud Computing
+
+Papers:
+- [Muir P et al., "The real cost of sequencing: scaling computation to keep pace with data generation". Genome Biology 17, 2016](https://doi.org/10.1186/s13059-016-0917-0.)
+
 ## Genome Databases 
 
 - [NCBI BLAST Database](https://blast.ncbi.nlm.nih.gov/smartblast/?LINK_LOC=BlastHomeLink)
