@@ -164,6 +164,7 @@ Papers:
 - https://github.com/bigdatagenomics (adam, snappea)
 - https://github.com/BD2KGenomics
 - https://github.com/kundajelab/dragonn
+- https://github.com/googlegenomics
 
 ## Companies, Research Institutes, and Projects
    
