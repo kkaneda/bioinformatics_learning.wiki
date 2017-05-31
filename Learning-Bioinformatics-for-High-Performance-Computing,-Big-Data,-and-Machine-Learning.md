@@ -53,7 +53,7 @@ Coursera courses:
 - [Genomic Data Science Specialization](https://www.coursera.org/specializations/genomic-data-science#courses)
 
 Text book, etc.:
-- [Phillip Compeau, Pavel Pevzner. "Bioinformatics Algorithms - An Active Learning Approach"](http://bioinformaticsalgorithms.com/). This is a textbook used by Bioinformatics Specialization.
+- [Phillip Compeau, Pavel Pevzner, "Bioinformatics Algorithms - An Active Learning Approach"](http://bioinformaticsalgorithms.com/). This is a textbook used by Bioinformatics Specialization.
 - [Rosalin: A platform for learning bioinformatics and programming through problem solving](http://rosalind.info/problems/locations/). Most (?) of the programming problems in this site also come from Bioinformatics Specialization.
 - [String Algorithms and Algrorithms in Computational Biology - Gusfield](http://web.cs.ucdavis.edu/~gusfield/cs224f11/)
 
@@ -78,11 +78,11 @@ Papers:
   This paper describes a system called
   [ADAM](https://github.com/bigdatagenomics/adam). It uses Apache
   Spark and Parquet to run (part of) sequencing and alignment in parallel.
-- [A. Dobin, et al. "STAR: ultrafast universal RNA-seq aligner". Bioinformatics, 2013](https://academic.oup.com/bioinformatics/article/29/1/15/272537/STAR-ultrafast-universal-RNA-seq-aligner)
-- [Y. Li, et al. "WHAM: a high-throughput sequence alignment method". SIGMOD, 2011](http://pages.cs.wisc.edu/~jignesh/publ/wham.pdf)
+- [A. Dobin, et al., "STAR: ultrafast universal RNA-seq aligner". Bioinformatics, 2013](https://academic.oup.com/bioinformatics/article/29/1/15/272537/STAR-ultrafast-universal-RNA-seq-aligner)
+- [Y. Li, et al., "WHAM: a high-throughput sequence alignment method". SIGMOD, 2011](http://pages.cs.wisc.edu/~jignesh/publ/wham.pdf)
 - [M. Zaharia, et al., "Faster and more accurate sequence alignment with SNAP". arXiv preprint, 2011](http://arxiv.org/abs/1111.5572)
-- [H. Li and R. Durbin. "Fast and accurate long-read alignment with Burrows–Wheeler transform". Bioinformatics, 2010](https://academic.oup.com/bioinformatics/article/26/5/589/211735/Fast-and-accurate-long-read-alignment-with-Burrows)
-- [H. Licorresponding and N. Homer. "A survey of sequence alignment algorithms for next-generation sequencing", Briefings in Bioinformatics, 2010](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2943993/)
+- [H. Li and R. Durbin, "Fast and accurate long-read alignment with Burrows–Wheeler transform". Bioinformatics, 2010](https://academic.oup.com/bioinformatics/article/26/5/589/211735/Fast-and-accurate-long-read-alignment-with-Burrows)
+- [H. Licorresponding and N. Homer, "A survey of sequence alignment algorithms for next-generation sequencing", Briefings in Bioinformatics, 2010](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2943993/)
   
 Software:
 - [Burrows-Wheeler Aligner](http://bio-bwa.sourceforge.net/): A
@@ -109,11 +109,11 @@ problems (e.g., why not try LSTM instead of HMM as people do for
 speech recognition). For example, one of the goals would be to predict phenotypes, such as disease risks, from a genotype. 
 
 Papers:
-- [T. Ching, et al. "Opportunities and obstacles for deep learning in biology and medicine". 2017](https://greenelab.github.io/deep-review/) This paper summarizes the current status of deep learning research and its challenges. The following three research areas are discussed with various example research work: (1) disease and patient categorization, (2) fundamental biological study, (3) treatment of patients. 
-- [M. Leung, et al. "Machine learning in genomic medicine: a review of computational problems and data sets". Proceedings of the IEEE, 2016](http://ieeexplore.ieee.org/document/7347331/). This paper summarizes how machine learning can solve problems in genomic medicine and proposes a cell variables approach where models are trained to predict how genotype influences “cell variables” such as concentrations of proteins.
-- [R. Irizarry, et al. "Biomedical data science". Course notes, EdX PH525.1x 2015](http://genomicsclass.github.io/book/)
-- [B. Yoon. "Hidden Markov Models and their applications in biological sequence analysis". Curr Genomics, 2009](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766791/)
-- [P. Larrañaga, et al. "Machine learning in bioinformatics". Brief Bioinform, 2006](https://academic.oup.com/bib/article/doi/10.1093/bib/bbk007/264025/Machine-learning-in-bioinformatics)
+- [T. Ching, et al., "Opportunities and obstacles for deep learning in biology and medicine". 2017](https://greenelab.github.io/deep-review/) This paper summarizes the current status of deep learning research and its challenges. The following three research areas are discussed with various example research work: (1) disease and patient categorization, (2) fundamental biological study, (3) treatment of patients. 
+- [M. Leung, et al., "Machine learning in genomic medicine: a review of computational problems and data sets". Proceedings of the IEEE, 2016](http://ieeexplore.ieee.org/document/7347331/). This paper summarizes how machine learning can solve problems in genomic medicine and proposes a cell variables approach where models are trained to predict how genotype influences “cell variables” such as concentrations of proteins.
+- [R. Irizarry, et al., "Biomedical data science". Course notes, EdX PH525.1x 2015](http://genomicsclass.github.io/book/)
+- [B. Yoon, "Hidden Markov Models and their applications in biological sequence analysis". Curr Genomics, 2009](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766791/)
+- [P. Larrañaga, et al., "Machine learning in bioinformatics". Brief Bioinform, 2006](https://academic.oup.com/bib/article/doi/10.1093/bib/bbk007/264025/Machine-learning-in-bioinformatics)
 
 Programming contests:
 - Merck Molecular Activity Challenge
