@@ -7,6 +7,7 @@
    * [Sequence Alignment](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#sequence-alignment)
    * [Data Science and Machine Learning](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#data-science-and-machine-learning)
    * [Data Compression](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#data-compression)
+   * [Cloud Computing](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#cloud-computing)
    * [Genome Databases](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#genome-databases)
    * [Workflow Management](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#workflow-management)
    * [Github](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#github)
