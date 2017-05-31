@@ -1,1 +1,1 @@
-Welcome to the bioinformatics_learning wiki!
+Welcome to the bioinformatics_learning wiki! Please visit [this page](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning).
