@@ -3,7 +3,7 @@
 * [Goal](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#goal)
 * [Background](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#background)
 * [Learning Material](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#background)
-* [Overview](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#overview)
+   * [Overview](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#overview)
    * [Sequence Alignment](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#sequence-alignment)
    * [Data Science and Machine Learning](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#data-science-and-machine-learning)
    * [Data Compression](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#data-compression)
