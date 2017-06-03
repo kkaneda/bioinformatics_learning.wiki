@@ -163,6 +163,7 @@ Papers:
 - https://github.com/enasequence/cramtools
 - https://github.com/bigdatagenomics (adam, snappea)
 - https://github.com/BD2KGenomics
+- https://github.com/opencb
 - https://github.com/kundajelab/dragonn
 - https://github.com/googlegenomics
 
@@ -176,7 +177,8 @@ Papers:
 - [DNAstack](https://www.dnastack.com/#/)
 - [DNAnexus](https://www.dnanexus.com/)
 - [Color Genomics](https://www.color.com/)
-- [Genomic Data Commons](https://gdc.cancer.gov/)
+- [OpenCB](https://gdc.cancer.gov/) 
+- [Open source for Computational Biology](http://www.opencb.org/) OpenCB provides advanced open-source software for the analysis of high-throughput genomic data.
 - [CANDLE - Exascale CANcer Distributed Learning Environment](https://cbiit.nci.nih.gov/ncip/hpc/candle)
 - [Computational Genomics Research Group](http://compbio.berkeley.edu/)
 
