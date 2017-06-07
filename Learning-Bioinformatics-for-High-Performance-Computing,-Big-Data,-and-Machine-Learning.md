@@ -182,7 +182,7 @@ Papers:
 - [Computational Genomics Research Group](http://compbio.berkeley.edu/)
 - [National Cancer Institue Genomic Data Commons](https://gdc.cancer.gov/) 
 
-## Conferences, Workshop, and Journals
+## Conferences, Workshops, and Journals
 
 - Bioinformatics
 - SIGMOD 
