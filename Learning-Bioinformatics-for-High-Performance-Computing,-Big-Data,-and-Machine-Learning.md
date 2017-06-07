@@ -182,6 +182,12 @@ Papers:
 - [Computational Genomics Research Group](http://compbio.berkeley.edu/)
 - [National Cancer Institue Genomic Data Commons](https://gdc.cancer.gov/) 
 
+## Conferences, Workshop, and Journals
+
+- Bioinformatics
+- SIGMOD 
+- [IEEE/ACM Transactions on Computational Biology and Bioinformatics](http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8857)
+
 # Potential Areas for Improvement
 
 This section discusses potential areas where we might be able to contribute to Bioinformatics and its practical applications. 
