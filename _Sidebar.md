@@ -12,6 +12,7 @@
    * [Workflow Management](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#workflow-management)
    * [Github](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#github)
    * [Companies, Research Institutes, and Projects](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#companies-research-institutes-and-projects)
+   * [Conferences, Workshops, and Journals](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#conferences-workshops-and-journals)
 * [Potential Areas for Improvement](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#potential-areas-for-improvement)
    * [Project Ideas](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#project-ideas)
 * [Miscellaneous Notes](https://github.com/kkaneda/bioinformatics_learning/wiki/Learning-Bioinformatics-for-High-Performance-Computing,-Big-Data,-and-Machine-Learning#miscellaneous-notes)
