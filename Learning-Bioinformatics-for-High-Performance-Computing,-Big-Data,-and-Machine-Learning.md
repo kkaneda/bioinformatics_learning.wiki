@@ -235,6 +235,11 @@ The following areas are interesting, but there might not be right problems to be
   BWA is written in C with no unit test code. Related work:
   [this code](https://github.com/ytchen0323/cloud-scale-bwamem) and
   [this discussion](https://github.com/bigdatagenomics/adam/issues/1311).
+- Sequence algorithm improvement. My naive question is here is whether we can 
+  use more than one reference genome to improve the sequencing accuracy. For example,
+  if the sequence speed is high enough, we should be able to sequence a given genome against 
+  multiple reference genomes and can get a better result? One question is how important for us
+  to improve sequencing accuracy. Will that affect the accuracy of the final result like variant calling?
 
 # Miscellaneous Notes
 
