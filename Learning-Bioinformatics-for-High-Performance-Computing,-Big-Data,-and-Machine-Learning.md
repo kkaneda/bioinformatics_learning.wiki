@@ -70,7 +70,7 @@ Please see a later section to know the details of the sequence alignment problem
 
 Papers:
 
-- [A. Roy et al., "Massively parallel processing of whole genome sequence data: an in-depth performance study". SIMOD, 2017](https://dl.acm.org/citation.cfm?id=3064048). This paper
+- [A. Roy et al., "Massively parallel processing of whole genome sequence data: an in-depth performance study". SIGMOD, 2017](https://dl.acm.org/citation.cfm?id=3064048). This paper
   describes a system called [GESALL](http://gesall.cs.umass.edu/). It
   aims to run existing genomic data analysis programs (e.g.,
   [GATK](https://software.broadinstitute.org/gatk/)) without rewriting.
