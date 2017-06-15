@@ -58,7 +58,7 @@ Text book, etc.:
 - [String Algorithms and Algrorithms in Computational Biology - Gusfield](http://web.cs.ucdavis.edu/~gusfield/cs224f11/)
 
 Software list:
-- [Awesome Bioinformatics ](https://github.com/danielecook/Awesome-Bioinformatics). A curated list of Bioinformatics software, resources, and libraries.
+- [Awesome Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics). A curated list of Bioinformatics software, resources, and libraries.
 
 ## Sequence Alignment
 
