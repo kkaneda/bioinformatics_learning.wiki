@@ -126,7 +126,6 @@ Software:
 - [MEME Suite](http://meme-suite.org/): Motif-based sequence analysis tool
 - [Bioconductor](https://www.bioconductor.org/): Tools for the analysis and comprehension of high-throughput genomic data.
 - [DragoNN](http://kundajelab.github.io/dragonn/): A toolkit to teach and learn about deep learning for genomics.
-- [Color Risk Model](https://github.com/color/risk-models): An implementation of the Claus risk model, which is a model of breast cancer risk from familial data.
 
 ## Data Compression
 
@@ -390,3 +389,7 @@ Other way to classify ML:
 - Text Mining
 - System Biology
 - Microarray
+
+## Cancer Related Info
+
+- [Color Risk Model](https://github.com/color/risk-models): An implementation of the Claus risk model, which is a model of breast cancer risk from familial data.
