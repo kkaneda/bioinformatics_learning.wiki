@@ -77,6 +77,7 @@ Papers:
   describes a system called [GESALL](http://gesall.cs.umass.edu/). It
   aims to run existing genomic data analysis programs (e.g.,
   [GATK](https://software.broadinstitute.org/gatk/)) without rewriting.
+- [C. Miller et al., "bam.iobio: a web-based, real-time, sequence alignment file inspector". Nature Methods, 2014](http://www.nature.com/nmeth/journal/v11/n12/full/nmeth.3174.html)
 - [F. Nothaft, et al., "Rethinking data-intensive science using scalable analytics systems". SIGMOD, 2015](https://amplab.cs.berkeley.edu/wp-content/uploads/2015/03/adam.pdf).
   This paper describes a system called
   [ADAM](https://github.com/bigdatagenomics/adam). It uses Apache
@@ -103,6 +104,7 @@ Software:
 - [SNAP](http://snap.cs.berkeley.edu/): A new sequence aligner that is
   3-20x faster and just as accurate as existing tools.
 - [STAR](https://github.com/alexdobin/STAR/): An ultrafast universal RNA-seq aligner.
+- [Bam.iobio](http://bam.iobio.io/)
   
 ### Data Science and Machine Learning
 
