@@ -119,6 +119,7 @@ Papers:
 - [R. Irizarry, et al., "Biomedical data science". Course notes, EdX PH525.1x 2015](http://genomicsclass.github.io/book/)
 - [B. Yoon, "Hidden Markov Models and their applications in biological sequence analysis". Curr Genomics, 2009](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766791/)
 - [P. Larrañaga, et al., "Machine learning in bioinformatics". Brief Bioinform, 2006](https://academic.oup.com/bib/article/doi/10.1093/bib/bbk007/264025/Machine-learning-in-bioinformatics)
+- https://github.com/hussius/deeplearning-biology: A list of implementations of deep learning methods to biology
 
 Programming contests:
 - Merck Molecular Activity Challenge
