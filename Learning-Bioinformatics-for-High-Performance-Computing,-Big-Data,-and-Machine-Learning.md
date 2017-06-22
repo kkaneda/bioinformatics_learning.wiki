@@ -367,6 +367,79 @@ that are themselves transcribed, making precise mapping difficult (cited from th
 - MEME
 - Position Frequency Matrix (PFM) and beyond
 
+### Regulatory Proteins and Transcription Factors
+
+(mostly cited from Bioinformatics Specialization course)
+
+It turns out that every plant cell keeps track of day and night
+independently of other cells, and that just three plant genes, called
+LCY, CCA1, and TOC1, are the clock’s master timekeepers. Such
+regulatory genes, and the *regulatory proteins* that they encode, are
+often controlled by external factors (e.g., nutrient availability or
+sunlight) in order to allow organisms to adjust their gene expression.
+
+For example, regulatory proteins controlling the circadian clock in
+plants coordinate circadian activity as follows. TOC1 promotes the
+expression of LCY and CCA1, whereas LCY and CCA1 repress the
+expression of TOC1, resulting in a *negative feedback loop*. In the
+morning, sunlight activates the transcription of LCY and CCA1,
+triggering the repression of TOC1 transcription. As light diminishes,
+so does the production of LCY and CCA1, which in turn do not repress
+TOC1 any more. Transcription of TOC1 peaks at night and starts
+promoting the transcription of LCY and CCA1, which in turn repress the
+transcription of TOC1, and the cycle begins again.
+
+LCY, CCA1, and TOC1 are able to control the transcription of other
+genes because the regulatory proteins that they encode are
+*transcription factors*, or master regulatory proteins that turn other
+genes on and off. A transcription factor regulates a gene by binding
+to a specific short DNA interval called a *regulatory motif*, or
+*transcription factor binding site*, in the gene's *upstream region*, a
+600-1000 nucleotide-long region preceding the start of the gene. For
+example, CCA1 binds to AAAAAATCT in the upstream region of many genes
+regulated by CCA1.
+
+### Motif Finding
+
+(mostly cited from Bioinformatics Specialization course)
+
+The life of a bioinformatician would be easy if regulatory motifs were
+completely conserved, but the reality is more complex, as regulatory
+motifs may vary at some positions, e.g., CCA1 may instead bind to
+AAGAACTCT. But how can we locate these regulatory motifs without
+knowing what they look like in advance? We need to develop algorithms
+for *motif finding*, the problem of discovering a “hidden message”
+shared by a collection of strings.
+
+```
+Given a collection of strings, find a set of k-mers, one from each
+string, that minimizes the score of the resulting motif.
+```
+
+To define scoring, consider a list of `t` DNA strings, where each
+string has length `n`, and select a k-mer from each string to form a
+collection Motifs, which we represent as a `t x k` motif matrix.
+
+Our goal is to select k-mers resulting in the most “conserved” motif
+matrix. One simple approach is to define Score(Motifs) as the number of
+unpopular letters in the motif matrix. Another approach is to
+construct a profile matrix as follow:
+
+- Construct the 4 × k count matrix `Count(Motifs)` counting the
+number of occurrences of each nucleotide in each column of the motif
+matrix; the `(i, j)`-th element of `Count(Motifs)` stores the number of
+times that nucleotide `i` appears in column `j` of Motifs.
+
+- Divide all of the elements in the count matrix by `t`, the number of
+rows in Motifs. This results in a profile matrix `P = Profile(Motifs)`
+for which `P[i][j]` is the frequency of the i-th nucleotide in the j-th
+column of the motif matrix. 
+
+Every column of `Profile(Motifs)` corresponds to a probability
+distribution. We can then score the motif based on the entropy of a
+motif matrix, which is defined as the sum of the entropies of its
+columns.
+
 ## Machine Learning Approach to Model the Genetic Basis of Disease Risks
 
 Genome-Wide association studies:
