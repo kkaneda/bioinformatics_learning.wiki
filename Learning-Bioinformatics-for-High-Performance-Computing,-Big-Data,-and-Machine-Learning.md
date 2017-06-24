@@ -106,9 +106,10 @@ Software:
   Apache Spark and Parquet.
 - [SNAP](http://snap.cs.berkeley.edu/): A new sequence aligner that is
   3-20x faster and just as accurate as existing tools.
-- [STAR](https://github.com/alexdobin/STAR/): An ultrafast universal RNA-seq aligner.
+- [STAR](https://giathub.com/alexdobin/STAR/): An ultrafast universal RNA-seq aligner.
 - [Bam.iobio](http://bam.iobio.io/)
-  
+- [Hail](https://hail.is/): Hail is an open-source, scalable framework for exploring and analyzing genomic data. Starting from genetic data in VCF, BGEN or PLINK format.
+
 ### Data Science and Machine Learning
 
 Machine learning is one of the areas that we see very rapid progress,
