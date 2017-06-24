@@ -89,7 +89,7 @@ Papers:
 - [H. Licorresponding and N. Homer, "A survey of sequence alignment algorithms for next-generation sequencing", Briefings in Bioinformatics, 2010](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2943993/)
   
 Videos:
-- [J. Bloom and T. Poterba, "Scaling Genetic Data Analysis with Apache Spark"](https://www.youtube.com/watch?v=pyeQusIN5Ao)
+- [J. Bloom and T. Poterba, "Scaling Genetic Data Analysis with Apache Spark". Spark Summit, 2017](https://www.youtube.com/watch?v=pyeQusIN5Ao)
 
 Software:
 - [Burrows-Wheeler Aligner](http://bio-bwa.sourceforge.net/): A
