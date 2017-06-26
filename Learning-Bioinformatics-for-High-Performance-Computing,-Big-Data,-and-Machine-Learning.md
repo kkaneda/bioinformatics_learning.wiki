@@ -108,7 +108,7 @@ Software:
   3-20x faster and just as accurate as existing tools.
 - [STAR](https://giathub.com/alexdobin/STAR/): An ultrafast universal RNA-seq aligner.
 - [Bam.iobio](http://bam.iobio.io/)
-- [Hail](https://hail.is/): Hail is an open-source, scalable framework for exploring and analyzing genomic data. Starting from genetic data in VCF, BGEN or PLINK format.
+- [Hail](https://hail.is/): An open-source, scalable framework for exploring and analyzing genomic data. Starting from genetic data in VCF, BGEN or PLINK format.
 
 ### Data Science and Machine Learning
 
@@ -433,7 +433,6 @@ construct a profile matrix as follow:
 number of occurrences of each nucleotide in each column of the motif
 matrix; the `(i, j)`-th element of `Count(Motifs)` stores the number of
 times that nucleotide `i` appears in column `j` of Motifs.
-
 - Divide all of the elements in the count matrix by `t`, the number of
 rows in Motifs. This results in a profile matrix `P = Profile(Motifs)`
 for which `P[i][j]` is the frequency of the i-th nucleotide in the j-th
@@ -470,6 +469,50 @@ Other way to classify ML:
 - Text Mining
 - System Biology
 - Microarray
+
+## Note on the Hail tech talk
+
+[Hail](https://hail.is/) is an open-source, scalable framework for exploring
+and analyzing genomic data. [Its techtalk](https://www.youtube.com/watch?v=pyeQusIN5Ao)) describes a table 
+for used for genetic data analysis `M`. `M[i,i]` represents a genotype of individual `i` at genome position `j`. 
+ 
+```
+M[i,j] = Genotype {
+  “call”: “A/T”,
+  “reads”: [10, 8],
+  “quality”: 43,
+  “p”: [43, 0, 52]
+}
+```
+ 
+The metadata associated with individuals is ID (e.g.,  “NA12878”). The metadata associated with genome positions is following:
+ 
+```
+Genomic Locus { 
+  “chromosome”: 1,
+  “position”: 16123092,
+  “reference: “A”,
+  “alternate: “T”,
+}
+```
+ 
+Additionally, there are two separate tables for metadata:
+ 
+```
+Locus-indexed table {
+  “Gene”: “SHH”,
+  “pred_impact” : “high”,
+  “pop_frequency”: 0.102
+}
+ 
+ID-indexed table {
+  “LDL”: 75.123,
+  “ancestry”: “SAS”,
+  “cohort”: “1KG”
+}
+```
+
+TODO(kaneda): Describe operations to the tables.
 
 ## Cancer Related Info
 
