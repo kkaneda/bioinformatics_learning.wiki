@@ -470,10 +470,10 @@ Other way to classify ML:
 - System Biology
 - Microarray
 
-## Note on the Hail tech talk
+## Note on the Hail Tech Talk
 
 [Hail](https://hail.is/) is an open-source, scalable framework for exploring
-and analyzing genomic data. [Its techtalk](https://www.youtube.com/watch?v=pyeQusIN5Ao)) describes a table 
+and analyzing genomic data. [Its tech talk](https://www.youtube.com/watch?v=pyeQusIN5Ao)) describes a table 
 for used for genetic data analysis `M`. `M[i,i]` represents a genotype of individual `i` at genome position `j`. 
  
 ```
