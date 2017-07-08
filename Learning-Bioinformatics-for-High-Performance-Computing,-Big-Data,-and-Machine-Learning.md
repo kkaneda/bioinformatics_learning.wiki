@@ -150,7 +150,7 @@ Software:
 
 Papers:
 - [Muir P et al., "The real cost of sequencing: scaling computation to keep pace with data generation". Genome Biology 17, 2016](https://doi.org/10.1186/s13059-016-0917-0)
-- [David H et al., "A Million Cancer Genome Warehouse", UCB/EECS-2012-211, 2012](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-211.html)
+- [David H et al., "A Million Cancer Genome Warehouse", UCB/EECS-2012-211, 2012](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-211.html). This technical paper summarizes the technical requirements and challenges of genome processing very well.
 
 ## Genome Databases 
 
