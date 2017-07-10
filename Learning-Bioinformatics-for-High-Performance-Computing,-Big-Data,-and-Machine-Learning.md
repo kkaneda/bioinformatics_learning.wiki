@@ -100,7 +100,7 @@ Software:
   interacting with high-throughput sequencing data.
 - [Genome Analytic Toolkit (GATK)](https://software.broadinstitute.org/gatk/):
   A toolkit offering a wide variety of tools with a primary focus on
-  variant discovery and genotyping.
+  variant discovery and genotyping. [This article]( https://software.broadinstitute.org/gatk/blog?id=9645) and [this article](https://blog.cloudera.com/blog/2016/04/genome-analysis-toolkit-now-using-apache-spark-for-data-processing/) explain the vision of GATK4 (e.g., Spark-based like ADAM).
 - [GESALL](http://gesall.cs.umass.edu/): A system for end-to-end processing of the genomic data.
 - [ADAM](https://github.com/bigdatagenomics/adam): A genomics analysis
   platform with specialized file formats built using Apache Avro,
