@@ -83,6 +83,7 @@ Papers:
   [ADAM](https://github.com/bigdatagenomics/adam). It uses Apache
   Spark and Parquet to run (part of) sequencing and alignment in parallel.
 - [A. Dobin, et al., "STAR: ultrafast universal RNA-seq aligner". Bioinformatics, 2013](https://academic.oup.com/bioinformatics/article/29/1/15/272537/STAR-ultrafast-universal-RNA-seq-aligner)
+- [H. Li, A Statistical Framework for SNP Calling, Mutation Discovery, Association Mapping and Population Genetical Parameter Estimation from Sequencing Data". Bioinformatics 27.21 (2011)](https://www.ncbi.nlm.nih.gov/pubmed/21903627)
 - [Y. Li, et al., "WHAM: a high-throughput sequence alignment method". SIGMOD, 2011](http://pages.cs.wisc.edu/~jignesh/publ/wham.pdf)
 - [M. Zaharia, et al., "Faster and more accurate sequence alignment with SNAP". arXiv preprint, 2011](http://arxiv.org/abs/1111.5572)
 - [H. Li and R. Durbin, "Fast and accurate long-read alignment with Burrows–Wheeler transform". Bioinformatics, 2010](https://academic.oup.com/bioinformatics/article/26/5/589/211735/Fast-and-accurate-long-read-alignment-with-Burrows)
