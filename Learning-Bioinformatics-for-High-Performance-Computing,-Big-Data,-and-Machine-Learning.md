@@ -110,6 +110,7 @@ Software:
 - [STAR](https://giathub.com/alexdobin/STAR/): An ultrafast universal RNA-seq aligner.
 - [Bam.iobio](http://bam.iobio.io/)
 - [Hail](https://hail.is/): An open-source, scalable framework for exploring and analyzing genomic data. Starting from genetic data in VCF, BGEN or PLINK format.
+- [GenomicsDB](https://github.com/Intel-HLS/GenomicsDB/wiki): A database built on top of the [TileDB](http://istc-bigdata.org/tiledb/index.html), which is a system for efficiently storing, querying and accessing sparse matrix/array data. 
 
 ### Data Science and Machine Learning
 
