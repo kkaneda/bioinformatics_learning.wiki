@@ -129,6 +129,7 @@ Papers:
 - https://github.com/hussius/deeplearning-biology: A list of implementations of deep learning methods to biology
 
 Programming contests:
+- [PrecisionFDA Truth Challenge](https://precision.fda.gov/challenges/truth/results)
 - Merck Molecular Activity Challenge
 - [NF2 Tumor Genomics Hackathon](https://sv.ai/hackathon/)
 
@@ -191,6 +192,7 @@ Papers:
 - [DNAstack](https://www.dnastack.com/#/)
 - [DNAnexus](https://www.dnanexus.com/)
 - [Color Genomics](https://www.color.com/)
+- [Sentieon](https://www.sentieon.com/)
 - [GENOOX](https://genoox.com/)
 - [OpenCB](http://www.opencb.org/) OpenCB provides advanced open-source software for the analysis of high-throughput genomic data.
 - [CANDLE - Exascale CANcer Distributed Learning Environment](https://cbiit.nci.nih.gov/ncip/hpc/candle)
