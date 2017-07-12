@@ -350,7 +350,9 @@ there is a nucleotide difference vs. some reference at a given
 position in an individual genome or transcriptome. It is usually
 accompanied by an estimate of variant frequency and some measure of
 confidence
-([reference](https://www.bioconductor.org/help/course-materials/2014/CSAMA2014/3_Wednesday/lectures/VariantCallingLecture.pdf))
+([reference](https://www.bioconductor.org/help/course-materials/2014/CSAMA2014/3_Wednesday/lectures/VariantCallingLecture.pdf)).
+
+Here is a citation from DeepVariant paper: For example, the widely-used GATK uses logistic regression to model base errors, hidden Markov models to compute read likelihoods, and naive Bayes classification to identify variants, which are then filtered to remove likely false positives using a Gaussian mixture model with hand-crafted features capturing common error modes. These techniques allow the GATK to achieve high but still imperfect accuracy on the Illumina sequencing platform3,4. Generalizing these models to other sequencing technologies has proven difficult due to the need for manual retuning or extending these statistical models (see e.g. Ion Torrent8,9), a major problem in an area with such rapid technological progress.
 
 ## RNA Sequence (RNA-seq) / Alignment
 
