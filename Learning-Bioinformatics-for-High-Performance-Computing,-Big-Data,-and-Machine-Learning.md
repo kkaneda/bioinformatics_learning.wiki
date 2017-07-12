@@ -191,6 +191,7 @@ Papers:
 - [DNAstack](https://www.dnastack.com/#/)
 - [DNAnexus](https://www.dnanexus.com/)
 - [Color Genomics](https://www.color.com/)
+- [GENOOX](https://genoox.com/)
 - [OpenCB](http://www.opencb.org/) OpenCB provides advanced open-source software for the analysis of high-throughput genomic data.
 - [CANDLE - Exascale CANcer Distributed Learning Environment](https://cbiit.nci.nih.gov/ncip/hpc/candle)
 - [Computational Genomics Research Group](http://compbio.berkeley.edu/)
